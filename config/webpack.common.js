@@ -66,8 +66,7 @@ export default {
         use: [
           MiniCssExtractPlugin.loader,
           'css-loader',
-          'sass-loader',
-          'resolve-url-loader'
+          'sass-loader'
         ]
       },
       {
