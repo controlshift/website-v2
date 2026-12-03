@@ -1,7 +1,7 @@
 import { merge } from 'webpack-merge'
 import CommonConfig from './webpack.common.js'
 import path from 'path'
-import { ESBuildMinifyPlugin } from 'esbuild-loader'
+import { EsbuildPlugin } from 'esbuild-loader'
 
 export default merge(CommonConfig, {
   mode: 'production',
@@ -15,7 +15,7 @@ export default merge(CommonConfig, {
   optimization: {
     minimize: true,
     minimizer: [
-      new ESBuildMinifyPlugin({
+      new EsbuildPlugin({
         target: 'es2015',
         css: true
       })
