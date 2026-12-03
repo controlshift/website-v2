@@ -1,3 +1,5 @@
+@use 'sass:map';
+
 .sector-header {
   padding-bottom: 75px;
 
@@ -78,7 +80,7 @@
       margin-top: 0;
     }
 
-    @media (max-width: map-get($grid-breakpoints, 'md')) {
+    @media (max-width: map.get($grid-breakpoints, 'md')) {
       margin: 5px 0;
       height: 50px;
     }
@@ -101,7 +103,7 @@
       }
     }
 
-    @media (max-width: map-get($grid-breakpoints, 'md')) {
+    @media (max-width: map.get($grid-breakpoints, 'md')) {
       margin: 20px 0;
 
       .step-image {
