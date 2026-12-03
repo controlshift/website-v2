@@ -1,4 +1,4 @@
 import './slate-editor-fix.scss'
-import CMS from 'netlify-cms-app'
+import CMS from 'decap-cms-app'
 // Initialize the CMS object
 CMS.init()

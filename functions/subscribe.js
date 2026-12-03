@@ -1,4 +1,3 @@
-import Mailchimp from 'mailchimp-api-v3';
 import fetch from 'node-fetch';
 
 export default async (request, context) => {
@@ -18,19 +17,24 @@ export default async (request, context) => {
   let result;
 
   if(recaptchaData.success) {
-    let mailchimp = new Mailchimp(process.env.MAILCHIMP_API_KEY);
-    try {
-      await mailchimp.request({
-        method : 'post',
-        path : `/lists/${MAILCHIMP_LIST_ID}/members`,
-        body : {
-          email_address : formObject.email,
-          status : 'pending'
-        }
+    const apiKey = process.env.MAILCHIMP_API_KEY
+    const datacenter = apiKey.split('-')[1]
+    const mailchimpResponse = await fetch(`https://${datacenter}.api.mailchimp.com/3.0/lists/${MAILCHIMP_LIST_ID}/members`, {
+      method: 'POST',
+      headers: {
+        'Authorization': `Basic ${Buffer.from(`any:${apiKey}`).toString('base64')}`,
+        'Content-Type': 'application/json'
+      },
+      body: JSON.stringify({
+        email_address : formObject.email,
+        status : 'pending'
       })
+    })
+
+    if (mailchimpResponse.ok) {
       result = {success: true, message: `Please confirm your email address by clicking on the link sent to ${formObject.email} to complete the subscription to the ControlShift mailing list.`};
-    } catch(err) {
-      const message = err.response.body.detail
+    } else {
+      const message = (await mailchimpResponse.json()).detail
       if (message.match(/is already a list member/)) {
         result = {success: true, message: `Please confirm your email address by clicking on the link sent to ${formObject.email} to complete the subscription to the ControlShift mailing list.`};
       } else {
