@@ -66,7 +66,18 @@ export default {
         use: [
           MiniCssExtractPlugin.loader,
           'css-loader',
-          'sass-loader'
+          {
+            loader: 'sass-loader',
+            options: {
+              sassOptions: {
+                // Bootstrap and hamburgers use deprecated Sass features we can't change.
+                quietDeps: true,
+                // Bootstrap 5 can only be customised via @import, so our entry files
+                // must keep using it until Bootstrap supports @use.
+                silenceDeprecations: ['import']
+              }
+            }
+          }
         ]
       },
       {
