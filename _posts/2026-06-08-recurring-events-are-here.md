@@ -50,4 +50,4 @@ Recurring events look like other events on the platform, but they include a badg
 
 Together we hope that these features make it easier to sustain regular event organizing while also accommodating different levels of organizer permissions. By making it easier to organize events on a regular basis, we hope to help organizations spend less time managing event logistics and more time supporting the people who make their campaigns possible. We're excited to already see these tools powering things like monthly meetings, postcard writing nights, craft circles, and happy hours. 
 
-If you have any questions about the new events options, [just let us know](mailto:support@controlshiftlabs.com)!
+If you have any questions about the new events options, [just let us know](mailto:support@controlshiftlabs.com)! You can also check out our [help doc with more information about repeating and recurring events](https://support.controlshiftlabs.com/article/556-recurring-repeating).
