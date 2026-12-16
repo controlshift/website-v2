@@ -6,18 +6,18 @@ image: /img/uploads/product-collage.png
 title: 2026 in ControlShift Updates!
 date: 2026-12-16T10:31:00.000-05:00
 ---
-2026 – what a year it's been! This year asked a lot of organizers, and you delivered. Throughout the year, we watched our organizations run campaigns of every size, from national pushes that drew huge numbers of signatures to hyper-local petitions that won important changes in a single community. Organizations mobilized supporters through various election around the world and kept building the grassroots energy and local groups that turn up week after week.
+2026 – what a year it's been! This year asked a lot of organizers, and you delivered. Throughout the year, we watched our organizations run campaigns of every size, from national pushes that drew huge numbers of signatures to hyper-local petitions that won important changes in a single community. Organizations mobilized supporters through various elections around the world and kept building the grassroots energy and local groups that turned up week after week.
 
-At ControlShift, we were also hard at work improving the tools available to our customers with the goal of making it easier for you to do your work while also increasing the impacts of your organizing. We wanted to take a look back at the features and improvements we've rolled out in the last year and highlight a few of the most important changes. 
+At ControlShift, we were also hard at work improving the tools available to our customers with the goal of making it easier for you to do your work, while also increasing the impacts of your organizing. We wanted to take a look back at the features and improvements we've rolled out in the last year and highlight a few of the most important changes. 
 
 ## Recurring and Repeating Events
 One of our larger feature sets from the last year is related to repeating and recurring events. Before this year, all events were one-off events that were individually created every time. This meant that even for regularly scheduled events, the host would need to create each event individually. 
 
-Now we've simplified this process for all users. For hosts who are not group organizers, org admins, or partner admins, we've added repeating events. When the repeating event option is chosen, we'll automatically email the host after their event ends prompting them to create their next event. The event creation form will have the same settings as their just-ended event. While these events still require moderation, we've made it easier and faster for these hosts to get their events submitted and then on the map. 
+Now we've simplified this process for all users. For hosts who are not group organizers, org admins, or partner admins, we've added repeating events. When the repeating event option is chosen, we'll automatically email the host after their event, ends prompting them to create their next event. The event creation form will have the same settings as their just-ended event. While these events still require moderation, we've made it easier and faster for these hosts to get their events submitted and on the map. 
 
-Group organizers, partner admins, and org admins also now have access to full recurring events. These events are created in batches, with prompts to renew the series ensuring that orphaned events are not left on the map. Org admins can now also create fixed-length series, which do not require renewals. 
+Group organizers, partner admins, and org admins also now have access to full recurring events. These events are created in batches, with prompts to renew the series ensuring that your event lookup pages don't include orphaned events. Org admins can now also create fixed-length series, which do not require renewals. 
 
-The creators of recurring events have special pages to manage their events series, with the ability to update information about all events in the series at the same time. For attendees of the series, we'll automatically invite them to the next series in the event – ensuring that each event has as many attendees as possible. We've also added subscription buttons to the series lookup page, which allows users to subscribe to the series and receive automatic event invitations and updates in their calendar app or Google calendar.  
+The creators of recurring events have special pages to manage their event series, with the ability to update information about all events in the series at the same time. For attendees of the series, we'll automatically invite them to the next event in the series – ensuring that each event has as many attendees as possible. We've also added subscription buttons to the series lookup page, which allows users to subscribe to the series and receive automatic event invitations and updates in their calendar app or Google calendar.  
 
 ![The recurring event series page ](/img/uploads/demo.controlshiftlabs.com_event_sequences_saturday-social-landscape.png "The recurring event series page ")
 <figcaption class="figure-caption">The recurring event series page </figcaption>
@@ -25,7 +25,7 @@ The creators of recurring events have special pages to manage their events serie
 [Bar Photo](https://unsplash.com/photos/person-sitting-near-wooden-desk-and-shelf-of-bottles-64B6Da0i9N4) by [Mohammad Saifullah](https://unsplash.com/@vessilli) on [Unsplash](https://unsplash.com/)
 </figcaption>
 
-We've also made it easy for org admins to manage the all series on the site. In addition to updating the basic event details, admins can now also do things like customize the theme, shift settings, custom fields and calendar association for all events in the series. 
+We've also made it easy for org admins to manage all series on the site. In addition to updating the basic event details, admins can now also do things like customize the theme, shift settings, custom fields, and the calendar association for all events in the series. 
 
 Interested in learning more about recurring and repeating events? [Check out our blog post for more details](https://www.controlshiftlabs.com/2026/10/07/recurring-events-are-here)
 
@@ -53,7 +53,7 @@ The first improvement was adding petitions to the local organizing map. We think
 The local map, now with petitions!
 </figcaption>
 
-We also overhauled the petition search experience – with a modernized UI and more features available to searchers. People searching for petitions on the site can now filter the results by category, will see matched-word highlights, and see tags for currently trending petitions. We also changed the search rankings to favor recently active campaigns, and we now include a prompt to create petitions on the page. 
+We also overhauled the petition search experience – with a modernized UI and more features available to searchers. People searching for petitions on the site can now filter the results by category, will see matched-word highlights, and see tags for currently trending petitions. We also changed the search rankings to favor recently active campaigns, and we now include a prompt to create new petitions on that page. 
 
 For more information on this search and discovery overhaul, [check out the related blog post](https://www.controlshiftlabs.com/2026/10/27/petition-search-improvements).
 
@@ -61,11 +61,11 @@ For more information on this search and discovery overhaul, [check out the relat
 In addition to the petition discovery improvements, we've released a bunch of other petition-related updates. Here's a roundup: 
 * We've tightened the connection between petitions and events by adding a banner to the petition page when there's an upcoming associated event. We're also now automatically posting an update in the petition's timeline section once an event ends. 
 
-* We updated the petition creation flow for effort and landing page petitions, switching them to the same one-field-at-time flow that we use for standalone petitions.
+* We updated the petition creation flow for effort and landing page petitions, switching them to the same one-field-at-a-time flow that we use for standalone petitions.
 
 * We've made the moderation flow a bit easier by showing a moderation status suggestion to admins in the moderation modal. We've also improved our flagging of inappropriate content and profanity.
 
-![Updated moderation](/img/uploads/llm-moderation.png "Updated moderation")
+<img src="https://www.controlshiftlabs.com/img/uploads/llm-moderation.png" width="85%" />
 
 * Users creating new petitions can now ask for help on the title field. When they do, we'll run the text they've already entered into the form through an AI model to provide three suggested titles.
 
@@ -74,12 +74,12 @@ In addition to the petition discovery improvements, we've released a bunch of ot
 * We ran various A/B tests on the signature form to improve conversions. Floating labels inside the signature form fields is now the default behavior (+.5%) and auto-scrolling the recent signers list became standard (+.35%). Meanwhile we didn't implement a two-column layout on the form (the one-column version is +.29%). 
 
 ## Groups
-We spent a large portion of last overhauling the groups tools and updating nearly every member-facing screen. This year we worked to improve the events experience for group members and organizers. Our work on recurring events started within groups, with the aim of making recurring monthly meetings, recurring lobby days, recurring movie nights, etc. easier for group organizers to manage. 
+We spent a large portion of 2025 overhauling the groups tools and updating nearly every member-facing screen. This year we worked to improve the events experience for group members and organizers. Our work on recurring events started within groups, with the aim of making recurring monthly meetings, recurring lobby days, recurring movie nights, etc. easier for group organizers to manage. 
 
 In addition to supporting full recurring events, we also built out management pages for group organizers that allow them to see, update, and manage all of their group's recurring events from one place. 
 
 Other groups-focused updates include: 
-* We expanded the group members who receive event invitation emails, now including those who have opted for updates from organizers only. 
+* We expanded the group members who receive event invitation emails, now including those who have subscribed to updates from organizers only. 
 
 * We improved the group event RSVP flow for organizations using email confirmations for actions. 
 
@@ -99,33 +99,33 @@ We've also rolled out various updates that don't conform to one of our main cate
 
 * We rolled out accessibility updates, including adding titles to embeds for screen readers and reduced motion support for animated elements on the signature form. 
 
-* We allowed for more customization of platform emails, including: customizing the subject lines of key petition and event emails; customizing confirmation emails at the petition, event, or calendar level for organizations using confirmation for actions; or customizing the share by email text at the platform and individual event or petition level.
+* We allowed for more customization of platform emails, including: customizing the subject lines of key petition and event emails; customizing confirmation emails at the petition, event, or calendar level for organizations using confirmation for actions; and customizing the share by email text at the platform and individual event or petition level.
 
 * We refreshed the admin page for blast emails, with support for filters, sorting, and clearer delivery statuses.
 
 ### Data
 We also improved our APIs throughout the year, including: 
-* building out support for looking up actions by Facebook ID (to handle data deletion requests)
-* switching to cursor pagination to speed up our largest API endpoints
-* adding a public JSON endpoint for events, which allows organizations to use their events data in new ways outside of ControlShift
-* richer webhooks with more data included for petitions and events
+* building out support for looking up actions by Facebook ID (to handle data deletion requests);
+* switching to cursor pagination to speed up our largest API endpoints;
+* adding a public JSON endpoint for events, which allows organizations to use their events data in new ways outside of ControlShift; and
+* richer webhooks with more data included for petitions and events.
 
-We also made various improvement to other platform data: 
-* standardizing postcode formatting on save so that your data is cleaner and more consistent
-* overhauling the Piwik integration to use Piwik PRO Tag manager, with custom ControlShift events pushed into the Piwik data layer. 
-* improving our Action Network integration to include syncing a user's preferred language, applying tags, and improving performance by making fewer API calls.
+We also made various improvements to other platform data: 
+* Standardizing postcode formatting on save so that your data is cleaner and more consistent
+* Overhauling the Piwik integration to use Piwik PRO Tag manager, with custom ControlShift events pushed into the Piwik data layer. 
+* Improving our Action Network integration to include syncing a user's preferred language, applying tags, and improving performance by making fewer API calls.
 
 ## Looking Ahead to 2027
 Each improvement this year came from listening to our organizations about what would help make their work easier and more impactful. Thank you to every customer who shared feedback, joined a test, or told us what was getting in the way.
 
 Want to try any of these features or talk through how they fit into your 2027 organizing plans? [Get in touch with our team](mailto:talk@controlshiftlabs.com). We'd love to hear what you're planning.
 
-<hr> 
+<hr /> 
 Image credits for banner collage:
 <figcaption class="figure-caption" markdown="1">
-[Three people holding coffee cups](https://unsplash.com/photos/three-person-holding-beverage-cups-6VhPY27jdps) by [Nathan Dumlao](https://unsplash.com/@nate_dumlao) on [Unsplash](https://unsplash.com/)
-[Royal Liver Building](https://unsplash.com/photos/beige-concrete-building-with-two-clocks-under-cloudy-blue-sky-91LFdXy0FA0) by [Conor Samuel](https://unsplash.com/@csbphotography) on [Unsplash](https://unsplash.com/)
-[Whale tale](https://unsplash.com/photos/humpback-whale-tail-breaching-ocean-9JrBiphz0e0) by [Abigail Lynn](https://unsplash.com/@shmabbss) on [Unsplash](https://unsplash.com/)
-[Humpback whale fluke](https://unsplash.com/photos/whales-tale-on-water-kkXDhAUnxYI) by [Thomas Lipke](https://unsplash.com/@t_lipke) on [Unsplash](https://unsplash.com/)
+[Three people holding coffee cups](https://unsplash.com/photos/three-person-holding-beverage-cups-6VhPY27jdps) by [Nathan Dumlao](https://unsplash.com/@nate_dumlao) on [Unsplash](https://unsplash.com/) <br/>
+[Royal Liver Building](https://unsplash.com/photos/beige-concrete-building-with-two-clocks-under-cloudy-blue-sky-91LFdXy0FA0) by [Conor Samuel](https://unsplash.com/@csbphotography) on [Unsplash](https://unsplash.com/)<br/>
+[Whale tale](https://unsplash.com/photos/humpback-whale-tail-breaching-ocean-9JrBiphz0e0) by [Abigail Lynn](https://unsplash.com/@shmabbss) on [Unsplash](https://unsplash.com/)<br />
+[Humpback whale fluke](https://unsplash.com/photos/whales-tale-on-water-kkXDhAUnxYI) by [Thomas Lipke](https://unsplash.com/@t_lipke) on [Unsplash](https://unsplash.com/)<br />
 [Ocean photo "Meereswellen unter blauem Himmel"](https://unsplash.com/de/fotos/meereswellen-unter-blauem-himmel-opwMTM5aMSA) by [Aaron Huber](https://unsplash.com/de/@aahubs) on [Unsplash](https://unsplash.com/)
 </figcaption>
