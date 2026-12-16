@@ -13,11 +13,11 @@ At ControlShift, we were also hard at work improving the tools available to our 
 ## Recurring and Repeating Events
 One of our larger feature sets from the last year is related to repeating and recurring events. Before this year, all events were one-off events that were individually created every time. This meant that even for regularly scheduled events, the host would need to create each event individually. 
 
-Now we've simplified this process for all users. For hosts who are not group organizers, org admins, or partner admins, we've added repeating events. When the repeating event option is chosen, we'll automatically email the host after their event, ends prompting them to create their next event. The event creation form will have the same settings as their just-ended event. While these events still require moderation, we've made it easier and faster for these hosts to get their events submitted and on the map. 
+Now we've simplified this process for every host. For hosts who are not group organizers, org admins, or partner admins, we've added repeating events. When the repeating event option is chosen, we'll automatically email the host after their event ends, prompting them to create their next event. The event creation form will have the same settings as their just-ended event. While these events still require moderation, we've made it easier and faster for these hosts to get their events submitted and on the map. 
 
 Group organizers, partner admins, and org admins also now have access to full recurring events. These events are created in batches, with prompts to renew the series ensuring that your event lookup pages don't include orphaned events. Org admins can now also create fixed-length series, which do not require renewals. 
 
-The creators of recurring events have special pages to manage their event series, with the ability to update information about all events in the series at the same time. For attendees of the series, we'll automatically invite them to the next event in the series – ensuring that each event has as many attendees as possible. We've also added subscription buttons to the series lookup page, which allows users to subscribe to the series and receive automatic event invitations and updates in their calendar app or Google calendar.  
+The creators of recurring events have special pages to manage their event series, with the ability to update information about all events in the series at the same time. For attendees of the series, we'll automatically invite them to the next event in the series – ensuring that each event has as many attendees as possible. We've also added subscription buttons to the series lookup page, which allows users to subscribe to the series and receive automatic event invitations and updates in their calendar app or Google Calendar.  
 
 ![The recurring event series page ](/img/uploads/demo.controlshiftlabs.com_event_sequences_saturday-social-landscape.png "The recurring event series page ")
 <figcaption class="figure-caption">The recurring event series page </figcaption>
@@ -46,11 +46,11 @@ Beyond our work on recurring and repeating events, we've also rolled out other u
 
 Within the petitions feature set, we worked to improve the petition discovery experience this year. 
 
-The first improvement was adding petitions to the local organizing map. We think of the local organizing map as a window through which users can easily see opportunities to get involved in their local community. Previously, the map included nearby events and groups. Now, petitions with specific locations will also appear on the map. We've added 'activity score' tracking to these petitions, to ensure that users aren't seeing ancient or irrelevant petitions on the map. The map of petitions is also embeddable, allowing organizations to showcase their work on external sites too.
+The first improvement was adding petitions to the local organizing map. We think of the local organizing map as a window through which users can easily see opportunities to get involved in their local community. Previously, the map included nearby events and groups. Now, petitions with specific locations will also appear on the map. We've added 'activity score' tracking to these petitions, to ensure that users aren't seeing outdated or irrelevant petitions on the map. The map of petitions is also embeddable, allowing organizations to showcase their work on external sites too.
 
 ![Map with petitions](/img/uploads/map-with-petitions.png "Map with petitions")
 <figcaption class="figure-caption" markdown="1">
-The local map, now with petitions!
+The local organizing map, now with petitions!
 </figcaption>
 
 We also overhauled the petition search experience – with a modernized UI and more features available to searchers. People searching for petitions on the site can now filter the results by category, will see matched-word highlights, and see tags for currently trending petitions. We also changed the search rankings to favor recently active campaigns, and we now include a prompt to create new petitions on that page. 
@@ -74,7 +74,7 @@ In addition to the petition discovery improvements, we've released a bunch of ot
 * We ran various A/B tests on the signature form to improve conversions. Floating labels inside the signature form fields is now the default behavior (+.5%) and auto-scrolling the recent signers list became standard (+.35%). Meanwhile we didn't implement a two-column layout on the form (the one-column version is +.29%). 
 
 ## Groups
-We spent a large portion of 2025 overhauling the groups tools and updating nearly every member-facing screen. This year we worked to improve the events experience for group members and organizers. Our work on recurring events started within groups, with the aim of making recurring monthly meetings, recurring lobby days, recurring movie nights, etc. easier for group organizers to manage. 
+Building on last year's full overhaul of the local group tools, with updates to nearly every member-facing screen, in 2026 we worked to improve the events experience for group members and organizers. Our work on recurring events started within groups, with the aim of making recurring monthly meetings, recurring lobby days, recurring movie nights, etc. easier for group organizers to manage. 
 
 In addition to supporting full recurring events, we also built out management pages for group organizers that allow them to see, update, and manage all of their group's recurring events from one place. 
 
@@ -111,8 +111,8 @@ We also improved our APIs throughout the year, including:
 * richer webhooks with more data included for petitions and events.
 
 We also made various improvements to other platform data: 
-* Standardizing postcode formatting on save so that your data is cleaner and more consistent
-* Overhauling the Piwik integration to use Piwik PRO Tag manager, with custom ControlShift events pushed into the Piwik data layer. 
+* Standardizing postcode formatting on save so that your data is cleaner and more consistent.
+* Overhauling the Piwik integration to use Piwik PRO Tag Manager, with custom ControlShift events pushed into the Piwik data layer. 
 * Improving our Action Network integration to include syncing a user's preferred language, applying tags, and improving performance by making fewer API calls.
 
 ## Looking Ahead to 2027
