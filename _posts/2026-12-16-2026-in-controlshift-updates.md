@@ -65,7 +65,7 @@ In addition to the petition discovery improvements, we've released a bunch of ot
 
 * We've made the moderation flow a bit easier by showing a moderation status suggestion to admins in the moderation modal. We've also improved our flagging of inappropriate content and profanity.
 
-![Updates in the moderation modal](https://www.controlshiftlabs.com/img/uploads/llm-moderation.png){ style="width: 50%;" }
+![Updates in the moderation modal](https://www.controlshiftlabs.com/img/uploads/llm-moderation.png)
 
 * Users creating new petitions can now ask for help on the title field. When they do, we'll run the text they've already entered into the form through an AI model to provide three suggested titles.
 
