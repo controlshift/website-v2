@@ -65,7 +65,7 @@ In addition to the petition discovery improvements, we've released a bunch of ot
 
 * We've made the moderation flow a bit easier by showing a moderation status suggestion to admins in the moderation modal. We've also improved our flagging of inappropriate content and profanity.
 
-<img src="https://www.controlshiftlabs.com/img/uploads/llm-moderation.png" width="85%" />
+![Updates in the moderation modal](https://www.controlshiftlabs.com/img/uploads/llm-moderation.png){ style="width: 50%;" }
 
 * Users creating new petitions can now ask for help on the title field. When they do, we'll run the text they've already entered into the form through an AI model to provide three suggested titles.
 
@@ -120,7 +120,8 @@ Each improvement this year came from listening to our organizations about what w
 
 Want to try any of these features or talk through how they fit into your 2027 organizing plans? [Get in touch with our team](mailto:talk@controlshiftlabs.com). We'd love to hear what you're planning.
 
-<hr /> 
+---
+
 Image credits for banner collage:
 <figcaption class="figure-caption" markdown="1">
 [Three people holding coffee cups](https://unsplash.com/photos/three-person-holding-beverage-cups-6VhPY27jdps) by [Nathan Dumlao](https://unsplash.com/@nate_dumlao) on [Unsplash](https://unsplash.com/) <br/>
