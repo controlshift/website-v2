@@ -44,9 +44,12 @@ These recurring events can be particularly useful for groups that hold regular m
 
 Recurring events look like other events on the platform, but they include a badge designating them as being part of a recurring event series. Users who click the badge will be brought to the event series page, which lists all upcoming events.
 
-![The recurring event series page ](/img/uploads/file-efvzi9oj2w.png "The recurring event series page ")
+![The recurring event series page ](/img/uploads/demo.controlshiftlabs.com_event_sequences_saturday-social-landscape.png "The recurring event series page ")
 
 <figcaption class="figure-caption">The recurring event series page </figcaption>
+<figcaption class="figure-caption" markdown="1">
+[Bar Photo](https://unsplash.com/photos/person-sitting-near-wooden-desk-and-shelf-of-bottles-64B6Da0i9N4) by [Mohammad Saifullah](https://unsplash.com/@vessilli) on [Unsplash](https://unsplash.com/)
+</figcaption>
 
 Together we hope that these features make it easier to sustain regular event organizing while also accommodating different levels of organizer permissions. By making it easier to organize events on a regular basis, we hope to help organizations spend less time managing event logistics and more time supporting the people who make their campaigns possible. We're excited to already see these tools powering things like monthly meetings, postcard writing nights, craft circles, and happy hours. 
 
