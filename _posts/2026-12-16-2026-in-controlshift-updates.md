@@ -120,6 +120,7 @@ Each improvement this year came from listening to our organizations about what w
 
 Want to try any of these features or talk through how they fit into your 2027 organizing plans? [Get in touch with our team](mailto:talk@controlshiftlabs.com). We'd love to hear what you're planning.
 
+P.S. You can check out all of our platform updates, including smaller changes and bug fixes in our [changelog](https://www.controlshiftlabs.com/changelog).
 ---
 
 Image credits for banner collage:
